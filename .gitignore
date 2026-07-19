@@ -1,1 +1,40 @@
+# WordPress data (contains wp-config.php with passwords!)
+wordpress_data/
+wp-content/
+wp-config.php
 
+# Database data (contains all your posts, users, settings!)
+db_data/
+*.sql
+*.sql.gz
+
+# Environment files
+.env
+*.env
+.env.local
+.env.*.local
+
+# Docker volumes
+volumes/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# System files
+desktop.ini
+.directory
+
+# Backup files
+*.bak
+*.backup
+*.old
